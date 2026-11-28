@@ -12,6 +12,14 @@ This GitHub profile brings together practical projects, technical explorations a
 ---
 ## Selected Regulatory Analyses
 
+### LNE Cash Register — Version 1.7 to 1.8
+
+**Technical and regulatory comparison of the LNE reference-system versions for French cash register software**
+
+A version-to-version analysis of the LNE reference system, examining the changes between versions 1.7 and 1.8 and their relevance to POS software providers, product teams and compliance professionals working with French fiscalisation requirements.
+
+[Download the PDF analysis](./articles/lne-cash-register-version-analysis/lne-cash-register-v1.7-v1.8.pdf) · [View the analysis page](./articles/lne-cash-register-version-analysis/)
+
 ### AMLA & EPPO — Connected by Design. Proven by Evidence.
 
 **The AMLA and EPPO Arrangement Connects Institutions, but Only Evidence Will Prove Cooperation**
